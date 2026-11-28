@@ -19,9 +19,11 @@ main{max-width:1280px;margin:0 auto;padding:0 20px 80px;display:grid;grid-templa
 .st button{flex:1;background:transparent;border:1px solid var(--line);color:var(--mut);padding:7px 0;border-radius:8px;font:600 12px Inter;cursor:pointer}
 .st button.on{color:#fff;border-color:var(--red);background:#ff2d5522}
 .file{font-size:11px;color:#6d6380;margin-top:8px;font-family:monospace}
+.r-Common{color:#9a90ab}.r-Uncommon{color:#4ade80}.r-Rare{color:#60a5fa}.r-Epic{color:#c084fc}.r-Legendary{color:#fbbf24}
 </style></head><body>
-<header><h1>CURSED <span>ASCENSION</span></h1><p>15 original sorcerers. Three forms each: Young, Awakened, Ascended.</p></header>
-<div class="tabs" id="tabs"></div><main id="grid"></main>
+<nav style="display:flex;justify-content:center;gap:20px;padding:18px;font-weight:600"><a href="#sorcerers" style="color:#f1edf7">Sorcerers</a><a href="#items" style="color:#f1edf7">Cursed Items</a><a href="docs.html" style="color:#ff2d55">Docs</a></nav><header><h1>CURSED <span>ASCENSION</span></h1><p>15 original sorcerers. Three forms each: Young, Awakened, Ascended.</p></header>
+<div id="sorcerers"></div><div class="tabs" id="tabs"></div><main id="grid"></main>
+<section id="items"><header style="padding-top:20px"><h1 style="font-size:clamp(40px,7vw,80px)">CURSED <span>ITEMS</span></h1><p>Consume these to evolve a sorcerer to the next form.</p></header><main id="igrid"></main></section>
 <script>
 const S=['Young','Awakened','Ascended'];
 fetch('characters.json').then(r=>r.json()).then(cs=>{
@@ -32,4 +34,5 @@ fetch('characters.json').then(r=>r.json()).then(cs=>{
   el.querySelectorAll('.st button').forEach(b=>b.onclick=()=>set(+b.dataset.s));set(1);cards.push(set);grid.appendChild(el)});
  S.forEach((s,i)=>{const b=document.createElement('button');b.textContent=`All ${s}`;b.onclick=()=>{cards.forEach(f=>f(i+1));tabs.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))};if(!i)b.className='on';tabs.appendChild(b)});
 });
+fetch('items.json').then(r=>r.json()).then(is=>{const g=document.getElementById('igrid');is.forEach(i=>{const d=document.createElement('div');d.className='card';d.innerHTML=`<div class="img" style="aspect-ratio:1"><img loading="lazy" src="items/${i.id}.jpg" alt="${i.name}"><span class="badge r-${i.rarity}">${i.rarity}</span></div><div class="info"><h2>${i.name}</h2><p>Evolves Stage ${i.evolves}</p><div class="file">${i.id}.jpg</div></div>`;g.appendChild(d)})});
 </script></body></html>
