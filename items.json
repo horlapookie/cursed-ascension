@@ -1,0 +1,50 @@
+[
+ {
+  "id": "ember-shard",
+  "name": "Ember Shard",
+  "rarity": "Common",
+  "evolves": "1 \u2192 2"
+ },
+ {
+  "id": "shadow-vial",
+  "name": "Shadow Vial",
+  "rarity": "Common",
+  "evolves": "1 \u2192 2"
+ },
+ {
+  "id": "storm-talisman",
+  "name": "Storm Talisman",
+  "rarity": "Uncommon",
+  "evolves": "1 \u2192 2"
+ },
+ {
+  "id": "bloodink-scroll",
+  "name": "Blood-Ink Scroll",
+  "rarity": "Uncommon",
+  "evolves": "1 \u2192 2"
+ },
+ {
+  "id": "frost-heart",
+  "name": "Frost Heart",
+  "rarity": "Rare",
+  "evolves": "2 \u2192 3"
+ },
+ {
+  "id": "void-orb",
+  "name": "Void Orb",
+  "rarity": "Rare",
+  "evolves": "2 \u2192 3"
+ },
+ {
+  "id": "jade-relic",
+  "name": "Jade Demon Relic",
+  "rarity": "Epic",
+  "evolves": "2 \u2192 3"
+ },
+ {
+  "id": "phoenix-elixir",
+  "name": "Phoenix Elixir",
+  "rarity": "Legendary",
+  "evolves": "2 \u2192 3"
+ }
+]
