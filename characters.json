@@ -1,0 +1,92 @@
+[
+ {
+  "id": "kaito",
+  "name": "Kaito",
+  "title": "Flame Fist brawler",
+  "power": "burning fists"
+ },
+ {
+  "id": "rin",
+  "name": "Rin",
+  "title": "Shadow Puppeteer",
+  "power": "shadow wolves rising from her shadow"
+ },
+ {
+  "id": "sora",
+  "name": "Sora",
+  "title": "Wind Blade swordsman",
+  "power": "swirling wind slashes"
+ },
+ {
+  "id": "hana",
+  "name": "Hana",
+  "title": "Blossom Barrier healer",
+  "power": "glowing petal barriers"
+ },
+ {
+  "id": "ryu",
+  "name": "Ryu",
+  "title": "Lightning Lancer",
+  "power": "crackling lightning spear"
+ },
+ {
+  "id": "mei",
+  "name": "Mei",
+  "title": "Blood-Ink calligrapher",
+  "power": "floating red ink kanji-like glyphs"
+ },
+ {
+  "id": "daichi",
+  "name": "Daichi",
+  "title": "Stone Monk giant",
+  "power": "floating boulders and stone armor"
+ },
+ {
+  "id": "yuki",
+  "name": "Yuki",
+  "title": "Frost Archer",
+  "power": "ice arrows and frost mist"
+ },
+ {
+  "id": "kenji",
+  "name": "Kenji",
+  "title": "Cursed Chain fighter",
+  "power": "glowing cursed chains"
+ },
+ {
+  "id": "aya",
+  "name": "Aya",
+  "title": "Mirror Illusionist",
+  "power": "floating shattered mirrors with reflections"
+ },
+ {
+  "id": "takeshi",
+  "name": "Takeshi",
+  "title": "Thunder Drum warrior",
+  "power": "thunder shockwaves from drums"
+ },
+ {
+  "id": "nori",
+  "name": "Nori",
+  "title": "Spirit Fox summoner",
+  "power": "glowing nine-tailed spirit fox"
+ },
+ {
+  "id": "haruto",
+  "name": "Haruto",
+  "title": "Void Star sorcerer",
+  "power": "swirling starfield void orbs"
+ },
+ {
+  "id": "kira",
+  "name": "Kira",
+  "title": "Serpent Whip assassin",
+  "power": "energy serpent whip"
+ },
+ {
+  "id": "jin",
+  "name": "Jin",
+  "title": "Sound Wave sorcerer",
+  "power": "visible pulsing sound rings"
+ }
+]
