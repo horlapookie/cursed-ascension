@@ -1,0 +1,556 @@
+{
+ "project": "Cursed Ascension",
+ "site": "https://horlapookie.github.io/cursed-ascension/",
+ "repo": "https://github.com/horlapookie/cursed-ascension",
+ "stages": [
+  {
+   "stage": 1,
+   "form": "Young",
+   "description": "Beginner form. Faint aura, simple outfit."
+  },
+  {
+   "stage": 2,
+   "form": "Awakened",
+   "description": "Developed, battle-ready form with a powerful aura."
+  },
+  {
+   "stage": 3,
+   "form": "Ascended",
+   "description": "Final, most powerful form with legendary gear."
+  }
+ ],
+ "rules": [
+  "A sorcerer consumes exactly one cursed item to move up exactly one stage.",
+  "Common/Uncommon items: Stage 1 (Young) -> Stage 2 (Awakened).",
+  "Rare/Epic/Legendary items: Stage 2 (Awakened) -> Stage 3 (Ascended).",
+  "Stage 3 is the maximum; no item works on an Ascended sorcerer.",
+  "Any item of the right tier works on any sorcerer."
+ ],
+ "sorcerers": [
+  {
+   "id": "kaito",
+   "name": "Kaito",
+   "title": "Flame Fist brawler",
+   "power": "burning fists",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/kaito-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kaito-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kaito-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/kaito-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kaito-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kaito-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/kaito-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kaito-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kaito-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "rin",
+   "name": "Rin",
+   "title": "Shadow Puppeteer",
+   "power": "shadow wolves rising from her shadow",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/rin-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/rin-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/rin-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/rin-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/rin-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/rin-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/rin-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/rin-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/rin-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sora",
+   "name": "Sora",
+   "title": "Wind Blade swordsman",
+   "power": "swirling wind slashes",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/sora-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/sora-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/sora-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/sora-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/sora-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/sora-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/sora-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/sora-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/sora-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hana",
+   "name": "Hana",
+   "title": "Blossom Barrier healer",
+   "power": "glowing petal barriers",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/hana-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/hana-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/hana-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/hana-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/hana-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/hana-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/hana-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/hana-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/hana-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ryu",
+   "name": "Ryu",
+   "title": "Lightning Lancer",
+   "power": "crackling lightning spear",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/ryu-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/ryu-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/ryu-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/ryu-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/ryu-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/ryu-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/ryu-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/ryu-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/ryu-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mei",
+   "name": "Mei",
+   "title": "Blood-Ink calligrapher",
+   "power": "floating red ink kanji-like glyphs",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/mei-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/mei-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/mei-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/mei-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/mei-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/mei-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/mei-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/mei-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/mei-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "daichi",
+   "name": "Daichi",
+   "title": "Stone Monk giant",
+   "power": "floating boulders and stone armor",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/daichi-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/daichi-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/daichi-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/daichi-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/daichi-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/daichi-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/daichi-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/daichi-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/daichi-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "yuki",
+   "name": "Yuki",
+   "title": "Frost Archer",
+   "power": "ice arrows and frost mist",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/yuki-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/yuki-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/yuki-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/yuki-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/yuki-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/yuki-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/yuki-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/yuki-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/yuki-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "kenji",
+   "name": "Kenji",
+   "title": "Cursed Chain fighter",
+   "power": "glowing cursed chains",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/kenji-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kenji-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kenji-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/kenji-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kenji-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kenji-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/kenji-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kenji-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kenji-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "aya",
+   "name": "Aya",
+   "title": "Mirror Illusionist",
+   "power": "floating shattered mirrors with reflections",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/aya-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/aya-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/aya-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/aya-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/aya-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/aya-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/aya-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/aya-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/aya-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "takeshi",
+   "name": "Takeshi",
+   "title": "Thunder Drum warrior",
+   "power": "thunder shockwaves from drums",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/takeshi-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/takeshi-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/takeshi-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/takeshi-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/takeshi-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/takeshi-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/takeshi-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/takeshi-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/takeshi-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "nori",
+   "name": "Nori",
+   "title": "Spirit Fox summoner",
+   "power": "glowing nine-tailed spirit fox",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/nori-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/nori-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/nori-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/nori-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/nori-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/nori-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/nori-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/nori-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/nori-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "haruto",
+   "name": "Haruto",
+   "title": "Void Star sorcerer",
+   "power": "swirling starfield void orbs",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/haruto-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/haruto-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/haruto-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/haruto-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/haruto-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/haruto-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/haruto-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/haruto-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/haruto-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "kira",
+   "name": "Kira",
+   "title": "Serpent Whip assassin",
+   "power": "energy serpent whip",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/kira-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kira-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kira-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/kira-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kira-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kira-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/kira-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/kira-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/kira-stage-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "jin",
+   "name": "Jin",
+   "title": "Sound Wave sorcerer",
+   "power": "visible pulsing sound rings",
+   "stages": [
+    {
+     "stage": 1,
+     "form": "Young",
+     "file": "images/jin-stage-1.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/jin-stage-1.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/jin-stage-1.jpg"
+    },
+    {
+     "stage": 2,
+     "form": "Awakened",
+     "file": "images/jin-stage-2.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/jin-stage-2.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/jin-stage-2.jpg"
+    },
+    {
+     "stage": 3,
+     "form": "Ascended",
+     "file": "images/jin-stage-3.jpg",
+     "url": "https://horlapookie.github.io/cursed-ascension/images/jin-stage-3.jpg",
+     "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/images/jin-stage-3.jpg"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "ember-shard",
+   "name": "Ember Shard",
+   "rarity": "Common",
+   "evolves": "1 -> 2",
+   "from_stage": 1,
+   "to_stage": 2,
+   "file": "items/ember-shard.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/ember-shard.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/ember-shard.jpg"
+  },
+  {
+   "id": "shadow-vial",
+   "name": "Shadow Vial",
+   "rarity": "Common",
+   "evolves": "1 -> 2",
+   "from_stage": 1,
+   "to_stage": 2,
+   "file": "items/shadow-vial.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/shadow-vial.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/shadow-vial.jpg"
+  },
+  {
+   "id": "storm-talisman",
+   "name": "Storm Talisman",
+   "rarity": "Uncommon",
+   "evolves": "1 -> 2",
+   "from_stage": 1,
+   "to_stage": 2,
+   "file": "items/storm-talisman.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/storm-talisman.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/storm-talisman.jpg"
+  },
+  {
+   "id": "bloodink-scroll",
+   "name": "Blood-Ink Scroll",
+   "rarity": "Uncommon",
+   "evolves": "1 -> 2",
+   "from_stage": 1,
+   "to_stage": 2,
+   "file": "items/bloodink-scroll.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/bloodink-scroll.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/bloodink-scroll.jpg"
+  },
+  {
+   "id": "frost-heart",
+   "name": "Frost Heart",
+   "rarity": "Rare",
+   "evolves": "2 -> 3",
+   "from_stage": 2,
+   "to_stage": 3,
+   "file": "items/frost-heart.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/frost-heart.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/frost-heart.jpg"
+  },
+  {
+   "id": "void-orb",
+   "name": "Void Orb",
+   "rarity": "Rare",
+   "evolves": "2 -> 3",
+   "from_stage": 2,
+   "to_stage": 3,
+   "file": "items/void-orb.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/void-orb.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/void-orb.jpg"
+  },
+  {
+   "id": "jade-relic",
+   "name": "Jade Demon Relic",
+   "rarity": "Epic",
+   "evolves": "2 -> 3",
+   "from_stage": 2,
+   "to_stage": 3,
+   "file": "items/jade-relic.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/jade-relic.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/jade-relic.jpg"
+  },
+  {
+   "id": "phoenix-elixir",
+   "name": "Phoenix Elixir",
+   "rarity": "Legendary",
+   "evolves": "2 -> 3",
+   "from_stage": 2,
+   "to_stage": 3,
+   "file": "items/phoenix-elixir.jpg",
+   "url": "https://horlapookie.github.io/cursed-ascension/items/phoenix-elixir.jpg",
+   "raw_url": "https://raw.githubusercontent.com/horlapookie/cursed-ascension/main/items/phoenix-elixir.jpg"
+  }
+ ]
+}
